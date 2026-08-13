@@ -1,5 +1,5 @@
 name: Support request
-description: Report a StillTab problem without sharing private task information.
+description: Report a Local Taskboard problem without sharing private task information.
 title: "[Support] "
 labels: [support]
 body:
@@ -22,9 +22,9 @@ body:
     validations:
       required: true
   - type: input
-    id: stilltab
+    id: local_taskboard
     attributes:
-      label: StillTab version
+      label: Local Taskboard version
       placeholder: "For example: 1.1.0"
     validations:
       required: true
